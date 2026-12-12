@@ -115,3 +115,20 @@ CREATE TABLE reservasi (
 --
 --   ALTER TABLE reservasi ADD COLUMN bukti_pembayaran VARCHAR(255) DEFAULT NULL AFTER status;
 -- -----------------------------------------------------
+
+-- -----------------------------------------------------
+-- Tambahan 2026-12-12: kategori Aksesoris + 8 alat baru
+-- (harga mengacu pada harga sewa tempat rental di Jogja/Garut, Des 2026)
+-- -----------------------------------------------------
+INSERT INTO kategori (nama_kategori) VALUES
+('Aksesoris');
+
+INSERT INTO alat (nama_alat, kategori_id, deskripsi, harga_per_hari, stok, foto) VALUES
+('Tenda Dome 6 Orang', 1, 'Tenda dome kapasitas 6 orang, cocok untuk rombongan atau camping keluarga besar, waterproof dan ventilasi bagus.', 75000, 3, 'tenda-dome-6.png'),
+('Flysheet 3x4', 1, 'Flysheet ukuran 3x4 meter, pelindung tambahan dari hujan dan panas, bisa dipasang sebagai atap bivak.', 15000, 8, 'flysheet.png'),
+('Matras Aluminium Foil', 2, 'Matras tipis berlapis aluminium foil, hangat, tahan lembap, dan ringan dibawa.', 10000, 12, 'matras-foil.png'),
+('Daypack 25L', 5, 'Tas harian 25 liter untuk tektok atau jalan santai, ringan dengan banyak kantong.', 18000, 6, 'daypack.png'),
+('Trekking Pole Sepasang', 6, 'Sepasang tongkat pendakian lipat, meringankan beban lutut saat naik dan turun gunung.', 12000, 10, 'trekking-pole.png'),
+('Hammock', 6, 'Hammock lipat praktis untuk bersantai di antara dua pohon, mudah dipasang.', 10000, 8, 'hammock.png'),
+('Kursi Lipat Camping', 6, 'Kursi lipat outdoor ringan, nyaman untuk bersantai di depan tenda.', 15000, 10, 'kursi-lipat.png'),
+('Meja Lipat Camping', 6, 'Meja lipat kecil untuk memasak atau makan bersama di area camp.', 15000, 6, 'meja-lipat.png');
